@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Rent Shield</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0B1F3A;
+    --gold: #C9973A;
+    --gold-light: #E8B96A;
+    --cream: #F9F6F0;
+    --text: #1A2B42;
+    --muted: #6B7A8D;
+    --border: #E2DDD6;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--cream);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    line-height: 1.8;
+  }
+
+  header {
+    background: var(--navy);
+    padding: 48px 24px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  header::before {
+    content: '';
+    position: absolute;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,151,58,0.15);
+    top: -100px; right: -60px;
+  }
+
+  header::after {
+    content: '';
+    position: absolute;
+    width: 200px; height: 200px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,151,58,0.1);
+    bottom: -80px; left: -40px;
+  }
+
+  .shield-icon {
+    width: 56px; height: 56px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    border-radius: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+    font-size: 26px;
+  }
+
+  header h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(28px, 5vw, 40px);
+    color: #fff;
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+  }
+
+  header h1 span { color: var(--gold-light); }
+
+  header p {
+    color: rgba(255,255,255,0.55);
+    font-size: 13px;
+    letter-spacing: 0.5px;
+  }
+
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+
+  .intro-card {
+    background: var(--navy);
+    color: rgba(255,255,255,0.85);
+    border-radius: 16px;
+    padding: 28px 32px;
+    margin-bottom: 40px;
+    border-left: 3px solid var(--gold);
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .intro-card strong { color: var(--gold-light); }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  .section-number {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--gold);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+
+  h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    color: var(--navy);
+    margin-bottom: 14px;
+    letter-spacing: -0.3px;
+  }
+
+  p { font-size: 15px; color: #3A4A5C; margin-bottom: 12px; }
+
+  ul {
+    list-style: none;
+    margin: 12px 0 16px;
+    padding: 0;
+  }
+
+  ul li {
+    font-size: 15px;
+    color: #3A4A5C;
+    padding: 7px 0 7px 20px;
+    position: relative;
+    border-bottom: 1px solid var(--border);
+  }
+
+  ul li:last-child { border-bottom: none; }
+
+  ul li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-weight: 600;
+  }
+
+  .highlight-box {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin: 16px 0;
+  }
+
+  .highlight-box.green {
+    border-left: 3px solid #2ECC71;
+    background: #F0FBF5;
+  }
+
+  .highlight-box.yellow {
+    border-left: 3px solid var(--gold);
+    background: #FBF8F0;
+  }
+
+  .divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--border), transparent);
+    margin: 40px 0;
+  }
+
+  .contact-card {
+    background: var(--navy);
+    border-radius: 16px;
+    padding: 32px;
+    text-align: center;
+    color: rgba(255,255,255,0.8);
+  }
+
+  .contact-card h3 {
+    font-family: 'DM Serif Display', serif;
+    color: #fff;
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+
+  .contact-card a {
+    color: var(--gold-light);
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  footer {
+    text-align: center;
+    padding: 24px;
+    color: var(--muted);
+    font-size: 12px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="shield-icon">🛡️</div>
+  <h1>Rent <span>Shield</span></h1>
+  <p>PRIVACY POLICY &nbsp;·&nbsp; LAST UPDATED: JUNE 2025</p>
+</header>
+
+<div class="container">
+
+  <div class="intro-card">
+    Rent Shield is a <strong>100% offline-first app</strong>. Your inspection data, photos, and reports are stored locally on your device. We do not collect, sell, or share your personal information with any third party.
+  </div>
+
+  <section>
+    <div class="section-number">01</div>
+    <h2>Information We Collect</h2>
+    <p>Rent Shield operates entirely on your device. The app stores the following information <strong>locally on your phone only</strong>:</p>
+    <ul>
+      <li>Property details you enter (address, type, notes)</li>
+      <li>Tenancy information (rent, deposit, landlord contact)</li>
+      <li>Inspection records and checklist data</li>
+      <li>Photos taken or selected during inspections</li>
+      <li>PDF reports generated within the app</li>
+    </ul>
+    <div class="highlight-box green">
+      <strong>None of this data is transmitted to our servers.</strong> Everything stays on your device unless you explicitly choose to share or export it.
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <div class="section-number">02</div>
+    <h2>Permissions We Request</h2>
+    <p>The app may request the following device permissions:</p>
+    <ul>
+      <li><strong>Camera</strong> — to capture photos during inspections</li>
+      <li><strong>Storage / Media</strong> — to save and access inspection photos and generated PDF reports</li>
+    </ul>
+    <div class="highlight-box yellow">
+      These permissions are used solely for app functionality. We do not access your camera or storage for any other purpose.
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <div class="section-number">03</div>
+    <h2>Data Storage & Security</h2>
+    <p>All data entered in Rent Shield is stored locally on your device using secure local database storage (Hive). Generated PDF reports are saved in your device's app documents folder.</p>
+    <p>We strongly recommend using your device's built-in backup features to avoid data loss if you change or reset your phone.</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <div class="section-number">04</div>
+    <h2>Data Sharing</h2>
+    <p>We do <strong>not</strong> share your data with anyone. The only time your data leaves the app is when <strong>you</strong> choose to:</p>
+    <ul>
+      <li>Share a PDF report via WhatsApp, email, or any other app</li>
+      <li>Export a backup file manually</li>
+    </ul>
+    <p>These actions are entirely user-initiated. We have no access to what you share or where you share it.</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <div class="section-number">05</div>
+    <h2>Third-Party Services</h2>
+    <p>Rent Shield does not currently integrate with any third-party analytics, advertising, or tracking services. We do not use Google Analytics, Firebase Analytics, or any similar tools.</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <div class="section-number">06</div>
+    <h2>Children's Privacy</h2>
+    <p>Rent Shield is not directed at children under the age of 13. We do not knowingly collect any information from children.</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <div class="section-number">07</div>
+    <h2>Changes to This Policy</h2>
+    <p>If we make significant changes to this privacy policy, we will update this page and revise the "Last Updated" date at the top. We encourage you to review this policy periodically.</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <div class="contact-card">
+    <h3>Questions or Concerns?</h3>
+    <p style="color:rgba(255,255,255,0.6); margin-bottom:12px; font-size:14px;">If you have any questions about this privacy policy or how Rent Shield handles your data, feel free to reach out.</p>
+    <a href="mailto:support@rentshieldapp.com">support@rentshieldapp.com</a>
+  </div>
+
+</div>
+
+<footer>
+  © 2025 Rent Shield &nbsp;·&nbsp; All rights reserved &nbsp;·&nbsp; Your data stays on your device.
+</footer>
+
+</body>
+</html>
